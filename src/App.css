@@ -1,0 +1,8 @@
+.app .card { transition: transform 200ms ease; }
+.app .card:hover { transform: translateY(-2px); }
+
+@media (max-width: 480px) {
+  .slot-window { height: 60px; }
+  .slot-row { height: 60px; font-size: 20px; }
+}
+
